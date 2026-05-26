@@ -1,0 +1,18 @@
+{application, gakudan_otel, [
+    {description, "OpenTelemetry span exporter for gakudan"},
+    {vsn, "git"},
+    {registered, [gakudan_otel_sup, gakudan_otel_registry]},
+    {mod, {gakudan_otel_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        telemetry,
+        opentelemetry_api
+    ]},
+    {env, [
+        {auto_setup, true}
+    ]},
+    {modules, []},
+    {licenses, ["MIT"]},
+    {links, [{"GitHub", "https://github.com/Taure/gakudan_otel"}]}
+]}.
