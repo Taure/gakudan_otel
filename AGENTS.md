@@ -13,7 +13,11 @@ https://github.com/Taure):
 - **[saiten](https://github.com/Taure/saiten)** - runtime-agnostic eval/scoring
   + CI gate.
 - **[madoguchi](https://github.com/Taure/madoguchi)** - MCP *server* framework.
-- **[sekisho](https://github.com/Taure/sekisho)** - LLM gateway / control plane.
+- **[sekisho](https://github.com/Taure/sekisho)** - LLM gateway / control plane
+  (virtual keys, budgets, audit; Anthropic + OpenAI chat + embeddings + Vertex).
+- **[bunko](https://github.com/Taure/bunko)** - agent memory + RAG (pgvector).
+- **[banto](https://github.com/Taure/banto)** - multi-agent repo concierge; the
+  showcase consumer wiring the pillars together.
 
 Other gakudan sisters: gakudan_metrics, gakudan_tickets (+ gakudan_tickets_github),
 gakudan_liveboard.
