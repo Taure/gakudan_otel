@@ -1,0 +1,46 @@
+# AGENTS.md
+
+Working agreement for agents and contributors on **gakudan_otel** - an
+OpenTelemetry span exporter for gakudan.
+
+## Ecosystem
+
+A gakudan sister library in a BEAM-native multi-agent stack (all under
+https://github.com/Taure):
+
+- **[gakudan](https://github.com/Taure/gakudan)** - agent orchestration runtime
+  (this library extends it).
+- **[saiten](https://github.com/Taure/saiten)** - runtime-agnostic eval/scoring
+  + CI gate.
+- **[madoguchi](https://github.com/Taure/madoguchi)** - MCP *server* framework.
+- **[sekisho](https://github.com/Taure/sekisho)** - LLM gateway / control plane.
+
+Other gakudan sisters: gakudan_metrics, gakudan_tickets (+ gakudan_tickets_github),
+gakudan_liveboard.
+
+**This repo** turns gakudan's telemetry events into OpenTelemetry spans for a
+tracing backend (see gakudan ADR 0008). Keep it in lockstep with any gakudan
+release that changes the telemetry surface.
+
+## Conventions
+
+- OTP 29+. The `~"..."` sigil, never `<<"...">>`. No `lists:foldl/foldr`.
+- JSON via the OTP `json` module. `?LOG_*` macros with `#{...}` map reports.
+- Docs: OTP `-moduledoc` / `-doc`. `{vsn, "git"}` - version derives from git tags.
+- Default to zero comments; comment only non-obvious *why*.
+
+## Commands
+
+```bash
+rebar3 compile
+rebar3 eunit
+rebar3 fmt          # CI runs fmt --check
+rebar3 xref
+rebar3 dialyzer
+rebar3 ex_doc
+```
+
+## Git and PRs
+
+Conventional commits. Always open a PR - never push to `main`. Every merge to
+`main` tags a release.
