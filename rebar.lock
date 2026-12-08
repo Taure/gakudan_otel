@@ -1,11 +1,11 @@
 {"1.2.0",
-[{<<"opentelemetry_api">>,{pkg,<<"opentelemetry_api">>,<<"1.5.0">>},0},
- {<<"telemetry">>,{pkg,<<"telemetry">>,<<"1.3.0">>},0}]}.
+[{<<"opentelemetry_api">>,{pkg,<<"opentelemetry_api">>,<<"1.5.1">>},0},
+ {<<"telemetry">>,{pkg,<<"telemetry">>,<<"1.4.3">>},0}]}.
 [
 {pkg_hash,[
- {<<"opentelemetry_api">>, <<"1A676F3E3340CAB81C763E939A42E11A70C22863F645AA06AAFEFC689B5550CF">>},
- {<<"telemetry">>, <<"FEDEBBAE410D715CF8E7062C96A1EF32EC22E764197F70CDA73D82778D61E7A2">>}]},
+ {<<"opentelemetry_api">>, <<"9CC3459FDE829DAAD284AE3D9913A9552B4614B530937692CFBE249DB62EB81A">>},
+ {<<"telemetry">>, <<"D0333FA869361E6833D6FF8E806FF4D8553FE1332FCCE0AF86C7381951A1DC2F">>}]},
 {pkg_hash_ext,[
- {<<"opentelemetry_api">>, <<"F53EC8A1337AE4A487D43AC89DA4BD3A3C99DDF576655D071DEED8B56A2D5DDA">>},
- {<<"telemetry">>, <<"7015FC8919DBE63764F4B4B87A95B7C0996BD539E0D499BE6EC9D7F3875B79E6">>}]}
+ {<<"opentelemetry_api">>, <<"C9C5777BB00998927A5D8FAFAE7CD7825439B86880A5D1B8716E686BBC0F9043">>},
+ {<<"telemetry">>, <<"17A63581CF2E832A238287F5FE6811E8CA1F333249F1376AD653164A3C4770D4">>}]}
 ].
