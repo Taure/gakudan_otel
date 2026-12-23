@@ -14,6 +14,8 @@ path. This gen_server exists only to own the table.
 
 -behaviour(gen_server).
 
+-include_lib("opentelemetry_api/include/opentelemetry.hrl").
+
 -export([start_link/0, store/2, lookup/1, take/1, erase_run/1]).
 -export([init/1, handle_call/3, handle_cast/2]).
 
@@ -30,14 +32,14 @@ store(Key, SpanCtx) ->
 -spec lookup(term()) -> {ok, opentelemetry:span_ctx()} | error.
 lookup(Key) ->
     case ets:lookup(?TAB, Key) of
-        [{_, SpanCtx}] -> {ok, SpanCtx};
+        [{_, #span_ctx{} = SpanCtx}] -> {ok, SpanCtx};
         [] -> error
     end.
 
 -spec take(term()) -> {ok, opentelemetry:span_ctx()} | error.
 take(Key) ->
     case ets:take(?TAB, Key) of
-        [{_, SpanCtx}] -> {ok, SpanCtx};
+        [{_, #span_ctx{} = SpanCtx}] -> {ok, SpanCtx};
         [] -> error
     end.
 
