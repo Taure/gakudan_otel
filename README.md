@@ -1,8 +1,8 @@
 # gakudan_otel
 
 [![CI](https://github.com/Taure/gakudan_otel/actions/workflows/ci.yml/badge.svg)](https://github.com/Taure/gakudan_otel/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/Taure/gakudan_otel)](LICENSE)
-[![Erlang](https://img.shields.io/badge/erlang-29%2B-blue)](.tool-versions)
+[![License](https://img.shields.io/github/license/Taure/gakudan_otel)](https://github.com/Taure/gakudan_otel/blob/main/LICENSE)
+[![Erlang](https://img.shields.io/badge/erlang-29%2B-blue)](https://github.com/Taure/gakudan_otel/blob/main/.tool-versions)
 
 OpenTelemetry span exporter for [`gakudan`](https://github.com/Taure/gakudan).
 
